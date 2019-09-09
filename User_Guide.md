@@ -1,6 +1,6 @@
 # Introduction #
 
-If you successfully installed wdleds using the [Installation](Installation.md) guide, the quest that is probably plaguing you is, how do you use it? To begin with, I have provided a set of essential scripts which you may find useful to begin with. Of course, you are free to write your own custom scripts to improve the functionality of this display and if you are ambitious and have a couple of My book devices...need I say more? Let's get started.
+If you successfully installed wdleds using the [[Installation]] guide, the quest that is probably plaguing you is, how do you use it? To begin with, I have provided a set of essential scripts which you may find useful to begin with. Of course, you are free to write your own custom scripts to improve the functionality of this display and if you are ambitious and have a couple of My book devices...need I say more? Let's get started.
 
 # Essential scripts #
 
@@ -21,13 +21,13 @@ The usage for this script is as follows:
 
 **Usage:** wdsetleds [-d disk] [-s value] [-hqv]
 
-**-d** [path](disk.md) - this path must be of the form /dev/sdX
+**-d [disk]** - this path must be of the form /dev/sdX
 
 **-h** - prints this message
 
 **-q** - quiet mode
 
-**-s** [value](value.md) - value must be between 0 and 63
+**-s [value]** - value must be between 0 and 63
 
 **-v** - verbose mode
 
@@ -45,13 +45,13 @@ The usage for this script is as follows:
 
 **Usage:** wdcpumeter [-d disk] [-hq] [-t 1 OR 2 OR 3] [-b]
 
-**-d** [path](disk.md) - this path must be of the form /dev/sdX
+**-d [disk]** - this path must be of the form /dev/sdX
 
 **-h** - prints this message
 
 **-q** - quiet mode
 
-**-t** [1,2 OR 3] - CPU load average 1=15 min,2=5 min OR 3=1 min
+**-t [1,2 OR 3]** - CPU load average 1=15 min,2=5 min OR 3=1 min
 
 **-b** - set for use with new bar type gauge
 
@@ -67,7 +67,7 @@ This script sets the gauge to display the disk usage, just like its Windows and 
 
 **-a** Displays the disk usage of all available disks (of the form sdX)
 
-**-d [path](disk.md)**
+**-d [disk]**
 
 > This path must be of the form /dev/sdX<partition number>
 > where partition number is optional. If the partition option
@@ -76,7 +76,7 @@ This script sets the gauge to display the disk usage, just like its Windows and 
 
 **-h** Prints this message
 
-**-p [partition](partition.md)**
+**-p [partition]**
 
 > Specify the partition or disks in a similar manner to disk path
 > for multiple partitions, repeat flag and  partition name
@@ -100,7 +100,7 @@ This script simply sets the fuel gauge to display the current RAM usage as repor
 
 **Usage:** wdmemmeter [-d disk] [-hq] [-b]
 
-**-d** [path](disk.md) - this path must be of the form /dev/sdX
+**-d [disk]** - this path must be of the form /dev/sdX
 
 **-h** - prints this message
 
