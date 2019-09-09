@@ -16,7 +16,7 @@ A: Because I will use it some day and also because the price was the same as the
 
 # Work done to enable device functionality #
 
-[Implementation details](Project_Implementation.md) - there should be sufficient information for those of you who wish to further develop this project or those of you who are curious about developing drivers for your own USB devices. As always the latest source code is available in the SVN.
+[[Implementation details|Project_Implementation]] - there should be sufficient information for those of you who wish to further develop this project or those of you who are curious about developing drivers for your own USB devices. As always the latest source code is available in the SVN.
 
 # Achievements #
 
@@ -40,5 +40,5 @@ As per request, I have put in two new pages in the Wiki to explain how to get th
 
 Please check out the following pages to get started:
 
-  * [Installation](Installation.md) - For a walk through of the installation process
-  * [User\_Guide](User_Guide.md) - For a quick guide on actually using the package
+  * [[Installation]] - For a walk through of the installation process
+  * [[User_Guide]] - For a quick guide on actually using the package
