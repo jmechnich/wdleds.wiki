@@ -4,8 +4,8 @@ Utilities to control the "Fuel Gauge" present on the My Book series of external 
 
 # Latest downloads #
 
-https://github.com/jmechnich/wdleds/releases
+<https://github.com/jmechnich/wdleds/releases>
 
 # Getting started #
 
-Get the package installed on any distribution by following the [Installation](Installation.md) guide and then get that ring or bar to finally light up by reading the [user guide](User_Guide.md)
+Get the package installed on any distribution by following the [[Installation]] guide and then get that ring or bar to finally light up by reading the [[user guide|User_Guide]]
